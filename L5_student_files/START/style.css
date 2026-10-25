@@ -1,0 +1,37 @@
+/* DEV.140 · Week 3 · Lecture 5 · START: your stylesheet. Follow along, one rule at a time. */
+
+
+h1 {
+  color: rgb(2, 225, 132);
+}
+
+
+p { font-size: 20px; }
+*/
+
+.note { color: #00d9ff; }
+*/
+
+
+#hero {
+  background-color: #410440;
+}
+
+.card {
+  border: 2px solid #09dce4;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+header {
+  padding: 24xp;
+  border-bottom: 4px solid #00ff84;
+  margin-bottom: 24px;
+}
+
+footer{
+  padding: 24px;
+  border-top: 16px solid #bf05f7;
+   margin-top: 24px;
+
+}
