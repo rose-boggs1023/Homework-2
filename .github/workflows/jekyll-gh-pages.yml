@@ -33,7 +33,6 @@ jobs:
       - name: Build with Jekyll
         uses: actions/jekyll-build-pages@v1
         with:
-         with:
   source: ./L5_student_files/START
   destination: ./_site
       - name: Upload artifact
